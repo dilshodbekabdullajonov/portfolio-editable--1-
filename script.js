@@ -60,10 +60,10 @@ form.addEventListener("submit", (e) => {
 
   const text = `
 🚀 New client Added:
-👤 Name: ${firstName}
-📧 Email: ${email}
-📌 Theme: ${theme}
-💬 Message: ${message}
+👤 Name: ${firstName.value}
+📧 Email: ${email.value}
+📌 Theme: ${theme.value}
+💬 Message: ${message.value}
   `;
 
   fetch(
