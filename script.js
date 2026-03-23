@@ -53,10 +53,10 @@ const form = document.querySelector("#cForm");
 form.addEventListener("submit", (e) => {
   e.preventDefault();
 
-  const firstName = document.querySelector(".first-name").value;
-  const email = document.querySelector(".email").value;
-  const theme = document.querySelector(".theme").value;
-  const message = document.querySelector(".message").value;
+  const firstName = document.querySelector(".first-name");
+  const email = document.querySelector(".email");
+  const theme = document.querySelector(".theme");
+  const message = document.querySelector(".message");
 
   const text = `
 🚀 New client Added:
